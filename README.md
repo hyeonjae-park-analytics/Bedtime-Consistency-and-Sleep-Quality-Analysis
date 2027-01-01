@@ -1,7 +1,7 @@
 
 # Bedtime Consistency and Sleep Quality Analysis
 
-**UCLA National Student Data Corps (NSDC) | Zero Variance Project**
+**UCLA National Student Data Corps (NSDC)**
 
 ## Project Overview
 
